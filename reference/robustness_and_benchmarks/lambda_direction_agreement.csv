@@ -1,0 +1,6 @@
+lambda_A,reference_lambda_A,status,n,same_direction,different_direction,median_abs_delta_R_difference
+0.032,0.064,complete,41,40,1,0.0937315969506079
+0.048,0.064,complete,41,41,0,0.0455249092689477
+0.064,0.064,complete,41,41,0,0.0
+0.08,0.064,complete,41,38,3,0.0529809314784971
+0.096,0.064,complete,41,41,0,0.08205927180679479

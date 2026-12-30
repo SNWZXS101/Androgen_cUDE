@@ -1,0 +1,21 @@
+{
+  "patients": 66,
+  "updates": 2000,
+  "selected_epoch": 2000,
+  "A_MAE_median": 1.1667112380229585,
+  "A_logMAE_median": 0.3023070293366139,
+  "PSA_MAE_median": 1.0834051093113504,
+  "PSA_logMAE_median": 0.3507237298177873,
+  "rho_ON_patient_median": 0.026984698078469437,
+  "rho_OFF_patient_median": 0.4631275717696439,
+  "rho_lower_fraction_samples": 0.462574981200049,
+  "rho_upper_fraction_samples": 0.0,
+  "condition_min": -1.9934293291196303,
+  "condition_max": 1.909685322425656,
+  "near_z_components": 8,
+  "near_S_patients": 0,
+  "max_training_vs_adaptive_A": 0.00021839712888502942,
+  "max_training_vs_adaptive_P": 0.01033579454604242,
+  "final_PSA_gradient_abs_error": 8.74257437277759e-12,
+  "off_windows": 131
+}

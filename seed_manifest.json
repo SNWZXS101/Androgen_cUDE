@@ -1,0 +1,11 @@
+{
+  "python": 20261105,
+  "numpy": 20261105,
+  "torch_cpu": 20261105,
+  "torch_cuda": 20261105,
+  "patient_order": "fixed ascending ID",
+  "symbolic_search": 20261105,
+  "MATLAB": 20261105,
+  "PYTHONHASHSEED": "20261105",
+  "deterministic_algorithms": true
+}

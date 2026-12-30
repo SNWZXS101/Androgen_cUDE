@@ -1,0 +1,49 @@
+{
+  "all_off_windows": 173,
+  "patients_with_180day_pairs": 41,
+  "patients_with_paired_observed_A": 18,
+  "delta_R_all_180_pairs": {
+    "n": 41,
+    "median": -0.12484227416263738,
+    "q25": -0.2614917974795808,
+    "q75": -0.04150468565760046,
+    "decrease": 32,
+    "increase": 9
+  },
+  "delta_R_matched_observed_A": {
+    "n": 18,
+    "median": -0.15814684431251663,
+    "q25": -0.3816629552821887,
+    "q75": -0.04341506142930536,
+    "decrease": 15,
+    "increase": 3
+  },
+  "delta_observed_A": {
+    "n": 18,
+    "median": -3.425,
+    "q25": -6.0,
+    "q75": -2.2,
+    "decrease": 17,
+    "increase": 1
+  },
+  "scenario_support": {
+    "fixed_A_D_E_from": "first recorded OFF start",
+    "C0": "each patient first and second actual OFF start",
+    "duration_days": 180,
+    "u": 0,
+    "nearest_support": "patient-specific Euclidean distance in D,E,Cbar; 95th percentile <=0.10 and maximum <=0.20",
+    "paired_total": 41,
+    "supported_count": 41,
+    "interpretation": "within-model standardized input, not clinical causal effect"
+  },
+  "scenario_delta_A": {
+    "n": 41,
+    "median": -2.4010527576984444,
+    "q25": -5.075074961530928,
+    "q75": -1.046356610504743,
+    "decrease": 34,
+    "increase": 7
+  },
+  "max_integral_discretization_error": 1.1775426163040947e-06,
+  "observed_followup_note": "first two actual ON-to-OFF transitions; no PSA peak selection"
+}

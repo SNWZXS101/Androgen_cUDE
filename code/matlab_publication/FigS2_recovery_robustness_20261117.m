@@ -1,0 +1,13 @@
+function FigS2_recovery_robustness_20261117(root)
+% 41 fixed patients; existing recalibrations and descriptive zero-boundary sensitivity.
+addpath(fullfile(root,'code','matlab_publication'));
+t=readtable(fullfile(root,'results','recovery_feature_revision','recovery_features_summary.csv'),'TextType','string');
+labels=["lambda_0.032","lambda_0.048","lambda_0.064","lambda_0.080","lambda_0.096"]; q=t(ismember(t.model,labels),:);assert(height(q)==5);
+[~,order]=ismember(labels,q.model);q=q(order,:);v=[0.032 0.048 0.064 0.080 0.096];
+f=figure('Visible','off','Color','w','Units','centimeters','Position',[1 1 18 8.8],'PaperPositionMode','auto');tl=tiledlayout(f,1,2,'TileSpacing','compact','Padding','compact');blue=[0 .447 .698];orange=[.835 .369 0];
+a=nexttile(tl);hold(a,'on');scatter(a,v,q.increment_negative,55,blue,'filled','o','DisplayName','Smaller increment');scatter(a,v,q.quadrant_right_lower,60,orange,'filled','d','DisplayName','Nonlower onset, lower late');ylim(a,[0 43]);xticks(a,v);xticklabels(a,{'0.032','0.048','0.064','0.080','0.096'});ylabel(a,'Patients (n = 41)');xlabel(a,'Turnover coefficient (day^{-1})');legend(a,'Location','south','Box','off','FontSize',8);text(a,.02,.98,'(a)','Units','normalized','VerticalAlignment','top','FontWeight','bold','FontSize',12);grid(a,'on');a.GridAlpha=.12;set(a,'FontName','Arial','FontSize',9.5,'Box','off','TickDir','out');
+r=t(t.model=="formal",:);assert(height(r)==1);tol=[0 .005 .01 .02]; counts=[r.boundary_tolerance_0 r.boundary_tolerance_0_005 r.boundary_tolerance_0_01 r.boundary_tolerance_0_02];near=[r.near_zero_abs_0 r.near_zero_abs_0_005 r.near_zero_abs_0_01 r.near_zero_abs_0_02];
+a=nexttile(tl);hold(a,'on');scatter(a,tol,counts,58,orange,'filled','d','DisplayName','Onset ≥ -tolerance and late < 0');scatter(a,tol,near,55,blue,'o','LineWidth',1.3,'DisplayName','|Onset change| ≤ tolerance');ylim(a,[-2 43]);xlim(a,[-0.001 0.021]);xticks(a,tol);xticklabels(a,{'0','0.005','0.01','0.02'});ylabel(a,'Patients (n = 41)');xlabel(a,'Numerical tolerance (nmol L^{-1} day^{-1})');legend(a,'Location','southeast','Box','off','FontSize',8);text(a,.02,.98,'(b)','Units','normalized','VerticalAlignment','top','FontWeight','bold','FontSize',12);grid(a,'on');a.GridAlpha=.12;set(a,'FontName','Arial','FontSize',9.5,'Box','off','TickDir','out');
+v2_save(f,root,'FigS2_recovery_robustness_20261117');
+raw=fullfile(root,'manuscript','figures','FigS2_recovery_robustness_20261117.pdf'); clean=fullfile(root,'manuscript','figures','FigS2_recovery_robustness_20261117.clean.pdf'); [status,~]=system(sprintf('pdftocairo -pdf "%s" "%s"',raw,clean)); assert(status==0,'Vector font cleanup failed'); movefile(clean,raw,'f');
+end

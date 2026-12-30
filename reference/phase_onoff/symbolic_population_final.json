@@ -1,0 +1,54 @@
+{
+  "selections": {
+    "ON": {
+      "phase": "ON",
+      "seed": 202611053,
+      "generation": 7,
+      "tree": "div(exp(add(-2.662, div(div(add(exp(X0), add(X0, X0)), div(1.862, X0)), exp(sub(exp(X0), mul(-2.363, -0.635)))))), add(exp(X0), add(X0, mul(X0, 1.018))))",
+      "nodes": 30,
+      "simplified_operations": 14,
+      "depth": 7,
+      "n_constants": 5,
+      "constants": "[-0.34621552016682644, 1.6631291818836607, -2.5954380210323222, -1.1139600891022248, 818.0233139627618]",
+      "expression": "0.707360020327672*exp(10.8320950596492*x*(2*x + exp(x))*exp(-exp(x)))/(819.023313962762*x + exp(x))",
+      "weighted_rmse": 0.012068315253765212,
+      "valid_dense": true,
+      "rmse": 0.008732968613918134,
+      "early_rmse": 0.014861864209983167,
+      "late_rmse": 0.008391272748072592,
+      "max_abs": 0.04263474850040694,
+      "late_bias": -0.004961434738051348,
+      "selected": true,
+      "effective_float_coefficients": 3
+    },
+    "OFF": {
+      "phase": "OFF",
+      "seed": 202611052,
+      "generation": 29,
+      "tree": "div(div(add(X0, exp(-1.421)), exp(exp(sub(X0, 1.239)))), exp(exp(add(div(X0, -0.646), add(div(X0, -0.646), sub(-2.187, 0.095))))))",
+      "nodes": 24,
+      "simplified_operations": 10,
+      "depth": 6,
+      "n_constants": 6,
+      "constants": "[-1.4702021378723191, 1.1930167936978753, -0.05289496148797516, -0.05024839828876961, -0.5335747382651383, -1.5457954941453647]",
+      "expression": "(x + 0.229879013235385)*exp(-2.75170509994837*exp(-38.8065242029652*x))*exp(-0.30330487424903*exp(x))",
+      "weighted_rmse": 0.012872804321099234,
+      "valid_dense": true,
+      "rmse": 0.01242530508918204,
+      "early_rmse": 0.014130525279673263,
+      "late_rmse": 0.01147808509722493,
+      "max_abs": 0.024923561062316697,
+      "late_bias": -0.011827568341133252,
+      "selected": true,
+      "effective_float_coefficients": 4
+    }
+  },
+  "generations_completed": {
+    "202611051_ON": 40,
+    "202611052_ON": 40,
+    "202611053_ON": 40,
+    "202611051_OFF": 40,
+    "202611052_OFF": 40,
+    "202611053_OFF": 40
+  }
+}

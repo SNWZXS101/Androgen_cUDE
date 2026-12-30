@@ -1,0 +1,15 @@
+{
+  "rho_RMSE_max": 0.04,
+  "A_trajectory_logdiff_median_max": 0.05,
+  "P_trajectory_logdiff_median_max": 0.05,
+  "A_trajectory_logdiff_p90_max": 0.15,
+  "P_trajectory_logdiff_p90_max": 0.15,
+  "A_logMAE_median_increase_max": 0.03,
+  "P_logMAE_median_increase_max": 0.03,
+  "epsilon_rho": 0.03,
+  "sample_seed": 20261105,
+  "sample_max_per_patient_phase": 100,
+  "sample_target": "rate residual plus 0.05 times log-rate residual",
+  "evaluation": "all observed-support points and all 66 independent full ODE solutions",
+  "phase_rule": "within 30 days after recorded treatment switch is transition, remaining points ON or OFF"
+}

@@ -1,0 +1,4 @@
+metric,n,unit,median,q1,q3,negative,positive,zero,bootstrap_n,seed,ci_method,ci_lower,ci_upper
+model_delta_rho_41,41,nmol/L/day,-0.1248422741626373,-0.2614917974795808,-0.0415046856576004,32,9,0,5000,20261111,percentile linear 2.5%-97.5%,-0.1897117341916081,-0.0826153073325904
+observed_delta_A_18,18,nmol/L,-3.425,-6.0,-2.2,17,1,0,5000,20261111,percentile linear 2.5%-97.5%,-5.5,-2.3
+model_delta_rho_18,18,nmol/L/day,-0.1581468443125166,-0.38166295528218863,-0.043415061429305325,15,3,0,5000,20261111,percentile linear 2.5%-97.5%,-0.37042716990405805,-0.046221760313754

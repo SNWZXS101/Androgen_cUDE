@@ -1,0 +1,31 @@
+{
+  "tool": "gplearn.SymbolicRegressor",
+  "version": "0.4.2",
+  "sklearn": "1.6.1",
+  "algorithm": "genetic programming expression trees",
+  "seeds": [
+    202611051,
+    202611052,
+    202611053
+  ],
+  "generations": 40,
+  "population_size": 600,
+  "init_depth": [
+    2,
+    5
+  ],
+  "operators": [
+    "add",
+    "sub",
+    "mul",
+    "div",
+    "exp"
+  ],
+  "archive": "All evaluated trees streamed from _parallel_evolve before gplearn prunes its historical populations; final numerical optimization applies to up to 100 distinct surviving trees per phase.",
+  "A_reference": "Piecewise linear-source convolution of neural rho from original ODE phase-start A; consistency with original independent ODE at shared time points in population_A_ode_consistency.csv.",
+  "protected_search": "gplearn protected division and exp clip \u00b150; final expressions use ordinary operations and are independently checked",
+  "selection": "valid unprotected dense 0-180, nonnegative <=6, <=30 nodes, prefer weighted RMSE within 15% of best with minimum complexity",
+  "weights": "ON 0\u20137 and 7\u2013180 each 1/2; OFF 0\u201360 and 60\u2013180 each 1/2; trapezoid within segment",
+  "units": "x=s/180 day; y=rho/(1 nmol L^-1 day^-1)",
+  "source_sha256": "f356c66bc310ed90cd4e4814fd65c66ac76890f4d156cd38b0a3707e7b33cdb6"
+}

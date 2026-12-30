@@ -1,0 +1,3 @@
+reference,comparison,lambda_A,seed,status,interpretation,patients,paired_patients,rho_MAE_median,rho_MAE_q1,rho_MAE_q3,rho_correlation_median,paired_delta_same_direction,paired_delta_correlation
+joint,aonly,0.064,20261105,complete,"between-model agreement, not ground-truth error",66,41,0.04071006263857188,0.027340160627133066,0.06680226867091432,0.9725498542380925,34,0.6510084267822115
+joint,linear,0.064,20261105,complete,"between-model agreement, not ground-truth error",66,41,0.0784722760214335,0.0483189212088061,0.12228018469209881,0.9138512434484115,32,0.01651445805038071

@@ -1,0 +1,24 @@
+{
+  "total_known_off": 173,
+  "eligible_180_windows": 129,
+  "eligible_180_patients": 64,
+  "local_peak_eligible": 37,
+  "transient_eligible": 6,
+  "transient_patients": 4,
+  "transient_loose": 8,
+  "transient_strict": 6,
+  "mixed_patients": 0,
+  "confirmed_and_unresolved_patients": 1,
+  "transient_peak_within_30day_observation": 5,
+  "transient_overshoot_late": 6,
+  "transient_rebound": 2,
+  "examples_autodiff": [
+    "016_03_OFF",
+    "055_01_OFF",
+    "016_01_OFF"
+  ],
+  "examples_selection": "largest peak-to-low drops, including windows with an unconfirmed valley, not exclusively confirmed transients",
+  "rule": "local peak <=50d followed by confirmed local valley <=90d, separation >=7d and drop >=max(0.05, 10% of window amplitude); diagnostic, not physiological",
+  "peak_observation_support": "nearest observed serum androgen in same OFF relative to peak, within 30d",
+  "group_decision": "no group-specific symbolic regression unless independent observational support and reproducible classification are established"
+}

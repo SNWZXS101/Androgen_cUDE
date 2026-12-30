@@ -1,0 +1,9 @@
+{
+  "params": [
+    0.03044932837080611,
+    0.5383822311119723,
+    0.5840708610579627
+  ],
+  "success": true,
+  "note": "Least-squares approximation of the patient-weighted neural mean."
+}

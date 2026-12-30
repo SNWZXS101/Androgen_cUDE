@@ -1,0 +1,10 @@
+{
+  "fixed_A_D_E_from": "first recorded OFF start",
+  "C0": "each patient first and second actual OFF start",
+  "duration_days": 180,
+  "u": 0,
+  "nearest_support": "patient-specific Euclidean distance in D,E,Cbar; 95th percentile <=0.10 and maximum <=0.20",
+  "paired_total": 41,
+  "supported_count": 41,
+  "interpretation": "within-model standardized input, not clinical causal effect"
+}

@@ -1,0 +1,13 @@
+phase,bin_start,bin_end,mean,median,q25,q75,n_patients,n_windows,measured_at_or_above_7_5,denominator_note
+OFF,0,30,2.5473677248677244,0.8,0.4,2.9125,63,108,5,patients with observations in bin; not an ever-recovered fraction
+OFF,30,60,5.114454022988506,3.466666666666667,1.225,8.25625,58,97,17,patients with observations in bin; not an ever-recovered fraction
+OFF,60,90,6.8619047619047615,5.575,3.1,10.4125,56,92,24,patients with observations in bin; not an ever-recovered fraction
+OFF,90,120,7.661475409836066,7.116666666666667,4.85,9.75,61,102,29,patients with observations in bin; not an ever-recovered fraction
+OFF,120,150,8.258474576271187,8.45,5.1,11.4,59,101,31,patients with observations in bin; not an ever-recovered fraction
+OFF,150,180,8.49327485380117,7.95,5.5,10.3,57,91,31,patients with observations in bin; not an ever-recovered fraction
+ON,0,30,6.059077380952381,5.21875,3.0875,8.38125,56,99,19,patients with observations in bin; not an ever-recovered fraction
+ON,30,60,0.8460638297872339,0.4,0.3,0.6499999999999999,47,68,0,patients with observations in bin; not an ever-recovered fraction
+ON,60,90,0.49097826086956525,0.4,0.3,0.5,46,75,0,patients with observations in bin; not an ever-recovered fraction
+ON,90,120,0.6320289855072464,0.4,0.3,0.775,46,69,0,patients with observations in bin; not an ever-recovered fraction
+ON,120,150,0.49216666666666664,0.4,0.3,0.6833333333333333,50,70,0,patients with observations in bin; not an ever-recovered fraction
+ON,150,180,0.48177777777777775,0.3333333333333333,0.3,0.5,45,73,0,patients with observations in bin; not an ever-recovered fraction

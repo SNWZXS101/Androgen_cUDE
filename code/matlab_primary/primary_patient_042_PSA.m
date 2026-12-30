@@ -1,0 +1,9 @@
+function primary_patient_042_PSA(root)
+id=42;kind='PSA';
+t=readtable(fullfile(root,'results','primary_trajectories',sprintf('patient_%03d.csv',id))); o=readtable(fullfile(root,'results','primary_observation_predictions.csv'));o=o(o.patient_id==id & strcmp(o.analyte,kind),:);
+assert(~isempty(o)); if strcmp(kind,'androgen'), y=t.A; lab='Serum testosterone (nmol/L)';else,y=t.P;lab='PSA (ng/mL)';end
+f=figure('Visible','off','Color','w','Position',[100 100 1100 680]);ax=axes(f);hold(ax,'on');hi=max([y;o.observed])*1.08;if hi<=0,hi=1;end
+switches=[1;find(diff(t.u)~=0)+1];for k=1:numel(switches),if t.u(switches(k))==0,continue;end;if k<numel(switches),right=t.time(switches(k+1));else,right=max(t.time);end;left=t.time(switches(k));patch(ax,[left right right left],[0 0 hi hi],[.90 .92 .93],'EdgeColor','none','HandleVisibility','off');end
+plot(ax,t.time,y,'Color',[.20 .42 .62],'LineWidth',2.3,'Tag','model_curve','DisplayName','Model');scatter(ax,o.time,o.observed,30,[.20 .22 .24],'filled','Tag','observations','DisplayName','Observed');xlabel(ax,'Days from baseline (shaded: ON)');ylabel(ax,lab);grid(ax,'on');set(ax,'FontName','Arial','FontSize',22,'TickDir','out','Box','off');ax.GridAlpha=.12;ylim(ax,[0 hi]);xlim(ax,[0 max(t.time)]);legend(ax,'Location','best','Box','off');
+stem=sprintf('patient_%03d_%s',id,kind);savefig(f,fullfile(root,'figures','primary','fig',[stem '.fig']));exportgraphics(f,fullfile(root,'figures','primary','png',[stem '.png']),'Resolution',180);close(f);g=openfig(fullfile(root,'figures','primary','fig',[stem '.fig']),'new','invisible');h=findall(g,'Tag','model_curve');assert(numel(h)==1);assert(numel(findall(g,'Tag','observations'))==1);assert(isempty(findall(g,'Type','image')));v=h.LineWidth;h.LineWidth=v+.2;assert(abs(h.LineWidth-v-.2)<1e-9);h.LineWidth=v;close(g);fprintf('verified %s\n',stem);
+end

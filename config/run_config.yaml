@@ -1,0 +1,121 @@
+seed: 20261105
+updates: 2000
+warm_updates: 200
+warm_P_weight: 0.1
+tau_D_on: 1.0
+tau_D_off: 30.0
+tau_E: 90.0
+lambda_A: 0.064
+dX: 0.0039
+delta: 0.013
+cP: 0.25
+H0: 0.15
+fC: 0.95
+rho_max: 6.0
+tau_bounds:
+- 10.0
+- 365.0
+alpha_max: 0.8
+mu_bounds:
+- 0.002
+- 0.5
+S_ratio_bounds:
+- 0.05
+- 20.0
+step: 1.0
+lr_theta: 0.002
+lr_condition: 0.006
+lr_mechanism: 0.003
+regularization: 0.0001
+model_version: sixstate_66_v1
+network:
+- 3
+- 12
+- 12
+- 5
+hidden_activation: tanh
+patients: 66
+patient_condition_dim: 4
+patient_bias: true
+initial_mu: 0.02
+initial_S_over_P0: 1.0
+initial_tau_q: 90.0
+initial_alpha: 0.2
+initial_D_E: first recorded u
+loss: Huber with delta 1, log(A+0.3) and log(P+0.1), patient mean then cohort mean
+optimizer: Adam
+gradient_clip_norm: 1.0
+lr_schedule: linear from 1 to 0.2 over 2000 updates
+epoch_definition: one optimizer update after all 66 patients contribute
+patient_order:
+- 1
+- 2
+- 3
+- 6
+- 12
+- 13
+- 14
+- 15
+- 16
+- 17
+- 19
+- 22
+- 24
+- 25
+- 26
+- 28
+- 29
+- 30
+- 31
+- 32
+- 36
+- 37
+- 39
+- 40
+- 41
+- 42
+- 44
+- 46
+- 50
+- 51
+- 52
+- 54
+- 55
+- 58
+- 60
+- 61
+- 62
+- 63
+- 64
+- 66
+- 71
+- 75
+- 77
+- 78
+- 79
+- 83
+- 84
+- 85
+- 86
+- 87
+- 88
+- 91
+- 93
+- 94
+- 95
+- 96
+- 97
+- 99
+- 100
+- 101
+- 102
+- 104
+- 105
+- 106
+- 108
+- 109
+positive_initial_A_rule: paired A0>0 and P0>0; A0 below 0.3 flagged; no hidden floor
+numerics: piecewise analytic D,E,C; 1-day max grid with event refinement; exponential
+  splitting; independent DOP853 rtol=1e-9 atol=1e-11
+fixed_parameter_status: reference or phenomenological effective scales; not directly
+  measured

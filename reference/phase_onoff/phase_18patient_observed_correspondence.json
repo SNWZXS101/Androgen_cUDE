@@ -1,0 +1,21 @@
+{
+  "analysis": "Descriptive same-patient sign comparison; model was calibrated to these observations, so this is not independent validation.",
+  "matched_patients": 18,
+  "time_definition": "First two actual OFF episodes >=180 days, median observed androgen within 150-180 days in each episode, comparing second minus first.",
+  "zero_sign_rule": "A tie in either change has undefined direction and is excluded from directional denominators.",
+  "delta_amplitude": {
+    "same_direction": 16,
+    "opposite_direction": 2,
+    "ties": 0,
+    "denominator": 18
+  },
+  "delta_late": {
+    "same_direction": 16,
+    "opposite_direction": 2,
+    "ties": 0,
+    "denominator": 18
+  },
+  "results\\matched_off_180day_pairs.csv_sha256": "a77f8e53711f5e9bceff9ff6a5a54aa1b4ca367a1670cd3c0fc8aed3f7fa6a93",
+  "results\\phase_onoff\\phase_pair_changes.csv_sha256": "d6befaa10888c52a63f3ee1a03352a9b21d1629cfefd069ca60828d4a61016c4",
+  "results\\phase_onoff\\phase_episode_manifest.csv_sha256": "b81a91ad2b0181e6f0ffd64ec9974da0ad4e89df083367f8758f8999985fd88c"
+}

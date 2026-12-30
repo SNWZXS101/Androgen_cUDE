@@ -1,0 +1,34 @@
+Six-state conditional universal differential equation
+Cohort calibration, 66 participants, 2000 joint updates
+
+Time t in days. The recorded treatment indicator u is 1 on treatment and
+0 off treatment. Initial D and E equal the first recorded indicator.
+A0 and P0 are the first paired positive measurements. q0 = A0/2, X0 = 1.
+C0 = 0. The deterministic exposure integral C is evaluated analytically.
+
+D' = (u-D)/tau_D(u)          tau_D(1) = 1 d, tau_D(0) = 30 d
+E' = (u-E)/90
+C' = D                      Cbar = C/(C+365)
+A' = rho - 0.064 A
+q' = (A/2-q)/tau_q
+X' = (mu_i G - 0.0039 - 0.013 X) X
+P' = 0.25 (S_i (0.05 A/A0 + 0.95 X H(G)/(X0 H(G0))) - P)
+
+K = 10 (1-alpha Cbar)
+G = 8 q A^2 / ((K+A)(A^2+4 q^2))
+H(G) = 0.15 + 0.85 G/(G+G0)
+G0 = G(A0,q0,Cbar0)
+
+The shared network maps (D,E,Cbar) to f0,...,f4. It has 12 tanh units
+in each of two hidden layers and five linear outputs.
+rho = 6 sigmoid(f0 + b_i + sum_k z_ik f_k), k = 1,...,4
+z_ik = 2 tanh(xi_ik - mean_i xi_ik)
+b_i = 3 tanh(beta_i - mean_i beta_i)
+
+A and q have units of nmol/L. P and S have units of ng/mL. The source
+rho is a model-derived concentration input in nmol/L/day. X is a latent
+dimensionless response. C has units of days. The response weight 0.95
+and turnover rate 0.064/day are modelling assumptions.
+Patient-specific parameters include mu_i and S_i. Shared estimated
+parameters include tau_q and alpha. Bounds and optimisation settings
+are recorded in config/run_config.yaml.

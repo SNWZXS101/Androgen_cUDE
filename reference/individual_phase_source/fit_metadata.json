@@ -1,0 +1,37 @@
+{
+  "chosen": {
+    "ON": "A2",
+    "OFF": "B3"
+  },
+  "shared": {
+    "ON_A": {
+      "tau": 0.8734265353808703,
+      "p": 1.0,
+      "success": true
+    },
+    "ON_B": {
+      "tau": 0.9269895435703934,
+      "p": 1.096562532406069,
+      "success": true
+    },
+    "OFF_A": {
+      "tau": 143.55086571150918,
+      "p": 1.0,
+      "success": true
+    },
+    "OFF_B": {
+      "tau": 77.87393529105861,
+      "p": 1.7680630645836024,
+      "success": true
+    }
+  },
+  "selection_rule": "A2 unless B2 or C2 has >=20% improvement in patient median and p90 source RMSE, no failed or negative windows; A3/B3 only if >=25% improvement in median and p90 source and >=10% in median A, <=10% time boundary and no failures.",
+  "patient_equal": "mean window RMSE within patient; pooled shared fit weights equal patients and windows within patient",
+  "bounds": "r0,r180 [0,6]; tau [0.5,2000] day; p [0.3,3]; C may leave endpoint range, never clipped",
+  "input_hashes": {
+    "results\\phase_onoff\\phase_rate_long.csv": "7978982e0dace25407bcc562104c7bd9aa74eea37b93d44b5bf232b913ca35bc",
+    "results\\phase_onoff\\phase_episode_manifest.csv": "b81a91ad2b0181e6f0ffd64ec9974da0ad4e89df083367f8758f8999985fd88c",
+    "results\\phase_onoff\\phase_pair_changes.csv": "d6befaa10888c52a63f3ee1a03352a9b21d1629cfefd069ca60828d4a61016c4",
+    "results\\phase_onoff\\population_rate.py": "0c2bb7b758d221a674e5fda624824a04e452a6eee4c21454ad909f308adc0481"
+  }
+}

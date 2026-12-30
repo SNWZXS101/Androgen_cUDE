@@ -1,0 +1,9 @@
+{
+  "patient_count": 41,
+  "actual_off_window_mean_max_abs_difference": 2.7755575615628914e-16,
+  "day90_mean_difference": -0.1658514574827954,
+  "day90_max_leave_one_out_change": 0.018986568940732612,
+  "day90_max_leave_one_out_patient": 62,
+  "units": "nmol/L/day",
+  "interpretation": "descriptive, not independent evidence"
+}
